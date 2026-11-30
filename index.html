@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NexaTech - Company Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-slate-50 text-slate-800">
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-blue-600">NexaTech</h1>
+
+        <div class="flex flex-wrap gap-4 text-sm">
+          <a href="#" onclick="showPage('home')" class="hover:text-blue-600">Home</a>
+          <a href="#" onclick="showPage('login')" class="hover:text-blue-600">Login</a>
+          <a href="#" onclick="showPage('register')" class="hover:text-blue-600">Register</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 1. HALAMAN UTAMA -->
+
+    <section id="home" class="page">
+      <div class="max-w-6xl mx-auto px-6 py-12">
+        <!-- HERO -->
+        <div class="bg-blue-600 text-white rounded-2xl p-10 md:p-14">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">Solusi Digital untuk Masa Depan</h2>
+
+          <p class="text-blue-100 max-w-xl mb-6">
+            NexaTech membantu perusahaan berkembang melalui teknologi, inovasi, dan layanan digital
+            terbaik.
+          </p>
+
+          <button
+            onclick="showPage('detail-company')"
+            class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50"
+          >
+            Tentang Kami
+          </button>
+        </div>
+
+        <!-- ABOUT COMPANY -->
+        <div class="py-16">
+          <h2 class="text-3xl font-bold mb-4">Tentang Kami</h2>
+
+          <p class="text-slate-600 leading-7 max-w-3xl">
+            NexaTech merupakan perusahaan teknologi yang berfokus pada pengembangan solusi digital,
+            pembuatan website, dan layanan teknologi informasi untuk membantu bisnis menjadi lebih
+            modern.
+          </p>
+        </div>
+
+        <!-- SERVICES -->
+        <div class="mb-16">
+          <h2 class="text-3xl font-bold mb-8">Layanan Kami</h2>
+
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow-sm">
+              <h3 class="font-bold text-xl mb-3">Web Development</h3>
+              <p class="text-slate-600">Pembuatan website modern dan responsif untuk bisnis.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm">
+              <h3 class="font-bold text-xl mb-3">UI/UX Design</h3>
+              <p class="text-slate-600">Desain antarmuka yang menarik dan mudah digunakan.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm">
+              <h3 class="font-bold text-xl mb-3">IT Consulting</h3>
+              <p class="text-slate-600">Konsultasi teknologi untuk meningkatkan bisnis.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- INFORMATION LIST -->
+        <div class="py-8">
+          <h2 class="text-3xl font-bold mb-2">Informasi Terbaru</h2>
+
+          <p class="text-slate-500 mb-8">Berbagai informasi seputar perusahaan kami.</p>
+
+          <div class="grid md:grid-cols-3 gap-6">
+            <!-- INFORMASI 1 -->
+            <div class="bg-white rounded-xl shadow-sm p-6">
+              <span class="text-sm text-blue-600 font-semibold"> Teknologi </span>
+
+              <h3 class="text-xl font-bold my-3">Transformasi Digital</h3>
+
+              <p class="text-slate-600 mb-4">
+                Mengenal pentingnya transformasi digital bagi perkembangan bisnis.
+              </p>
+
+              <button
+                onclick="showDetail('digital')"
+                class="text-blue-600 font-semibold hover:underline"
+              >
+                Baca Selengkapnya &rarr;
+              </button>
+            </div>
+
+            <!-- INFORMASI 2 -->
+            <div class="bg-white rounded-xl shadow-sm p-6">
+              <span class="text-sm text-blue-600 font-semibold"> Perusahaan </span>
+
+              <h3 class="text-xl font-bold my-3">Layanan Web Development</h3>
+
+              <p class="text-slate-600 mb-4">
+                Informasi layanan pengembangan website profesional kami.
+              </p>
+
+              <button
+                onclick="showDetail('web')"
+                class="text-blue-600 font-semibold hover:underline"
+              >
+                Baca Selengkapnya &rarr;
+              </button>
+            </div>
+
+            <!-- INFORMASI 3 -->
+            <div class="bg-white rounded-xl shadow-sm p-6">
+              <span class="text-sm text-blue-600 font-semibold"> Pengumuman </span>
+
+              <h3 class="text-xl font-bold my-3">Inovasi Masa Depan</h3>
+
+              <p class="text-slate-600 mb-4">Komitmen kami dalam menghadirkan inovasi teknologi.</p>
+
+              <button
+                onclick="showDetail('innovation')"
+                class="text-blue-600 font-semibold hover:underline"
+              >
+                Baca Selengkapnya &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="mt-16 border-t pt-6 text-center text-slate-500">
+          &copy; 2026 NexaTech. All rights reserved.
+        </footer>
+      </div>
+    </section>
+
+    <!-- 2. HALAMAN DETAIL INFORMASI -->
+
+    <section id="detail" class="page hidden">
+      <div class="max-w-5xl mx-auto px-6 py-16">
+        <button onclick="showPage('home')" class="text-blue-600 mb-6 hover:underline">
+          &larr; Kembali ke Halaman Utama
+        </button>
+
+        <div id="detail-content" class="bg-white p-8 rounded-2xl shadow-sm"></div>
+      </div>
+    </section>
+
+    <!-- DETAIL PROFIL PERUSAHAAN -->
+
+    <section id="detail-company" class="page hidden">
+      <div class="max-w-5xl mx-auto px-6 py-16">
+        <button onclick="showPage('home')" class="text-blue-600 mb-6 hover:underline">
+          &larr; Kembali ke Home
+        </button>
+
+        <div class="bg-white p-8 rounded-xl shadow-sm space-y-6">
+          <h1 class="text-3xl font-bold">Profil Perusahaan</h1>
+
+          <div>
+            <h2 class="text-xl font-bold mb-2">Tentang NexaTech</h2>
+
+            <p class="text-slate-600 leading-7">
+              NexaTech adalah perusahaan yang bergerak di bidang teknologi informasi dan
+              transformasi digital. Kami menyediakan layanan pengembangan website, desain digital,
+              serta solusi teknologi untuk berbagai kebutuhan.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="text-xl font-bold mb-2">Visi</h2>
+
+            <p class="text-slate-600 leading-7">
+              Menjadi perusahaan teknologi yang inovatif dan terpercaya dalam membantu perkembangan
+              dunia digital.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="text-xl font-bold mb-2">Misi</h2>
+
+            <ul class="list-disc ml-5 text-slate-600 space-y-2">
+              <li>Menciptakan solusi digital berkualitas.</li>
+              <li>Mengembangkan teknologi yang inovatif.</li>
+              <li>Memberikan pelayanan terbaik kepada pelanggan.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="text-xl font-bold mb-2">Kontak</h2>
+
+            <p class="text-slate-600">Email: info@nexatech.com</p>
+            <p class="text-slate-600">Telepon: +62 812-3456-7890</p>
+            <p class="text-slate-600">Alamat: Bandung, Indonesia</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HALAMAN LOGIN -->
+
+    <section id="login" class="page hidden">
+      <div class="min-h-[80vh] flex items-center justify-center px-6">
+        <div class="bg-white p-8 rounded-2xl shadow-sm w-full max-w-md">
+          <h1 class="text-3xl font-bold text-center mb-2">Login</h1>
+
+          <p class="text-slate-500 text-center mb-8">Selamat datang kembali di NexaTech</p>
+
+          <form id="login-form">
+            <div class="mb-4">
+              <label class="block mb-2 font-medium">Email</label>
+
+              <input
+                type="email"
+                required
+                placeholder="Masukkan email"
+                class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                id="login-email"
+              />
+            </div>
+
+            <div class="mb-6">
+              <label class="block mb-2 font-medium">Password</label>
+
+              <input
+                type="password"
+                required
+                placeholder="Masukkan password"
+                class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                id="login-password"
+              />
+            </div>
+
+            <button
+              type="submit"
+              class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700"
+            >
+              Masuk
+            </button>
+          </form>
+
+          <p class="text-center mt-6 text-sm text-slate-600">
+            Belum punya akun?
+
+            <a href="#" onclick="showPage('register')" class="text-blue-600 font-semibold">
+              Daftar
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HALAMAN REGISTRASI -->
+
+    <section id="register" class="page hidden">
+      <div class="min-h-[80vh] flex items-center justify-center px-6 py-10">
+        <div class="bg-white p-8 rounded-2xl shadow-sm w-full max-w-md">
+          <h1 class="text-3xl font-bold text-center mb-2">Registrasi</h1>
+
+          <p class="text-slate-500 text-center mb-8">Buat akun baru Anda</p>
+
+          <form id="register-form">
+            <div class="mb-4">
+              <label class="block mb-2 font-medium">Nama Lengkap</label>
+
+              <input
+                type="text"
+                required
+                placeholder="Masukkan nama"
+                class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                id="register-name"
+              />
+            </div>
+
+            <div class="mb-4">
+              <label class="block mb-2 font-medium">Email</label>
+
+              <input type="email" id="register-email" required placeholder="Masukkan email" />
+            </div>
+
+            <div class="mb-6">
+              <label class="block mb-2 font-medium">Password</label>
+
+              <input
+                type="password"
+                required
+                minlength="6"
+                placeholder="Buat password"
+                class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                id="register-password"
+              />
+            </div>
+
+            <button
+              type="submit"
+              class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700"
+            >
+              Daftar
+            </button>
+          </form>
+
+          <p class="text-center mt-6 text-sm text-slate-600">
+            Sudah punya akun?
+
+            <a href="#" onclick="showPage('login')" class="text-blue-600 font-semibold"> Login </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HALAMAN CRUD LAYANAN -->
+
+    <section id="services" class="page hidden">
+      <div class="max-w-6xl mx-auto px-6 py-12">
+        <button onclick="showPage('dashboard')" class="text-blue-600 mb-6 hover:underline">
+          &larr; Kembali ke Dashboard
+        </button>
+
+        <div class="flex flex-col md:flex-row justify-between gap-4 mb-8">
+          <div>
+            <h1 class="text-3xl font-bold">Kelola Layanan</h1>
+            <p class="text-slate-500 mt-2">Tambah, ubah, dan hapus layanan NexaTech.</p>
+          </div>
+        </div>
+
+        <div class="grid lg:grid-cols-[380px_1fr] gap-8 items-start">
+          <form id="service-form" class="bg-white p-6 rounded-xl shadow-sm">
+            <input type="hidden" id="service-id" />
+
+            <h2 id="service-form-title" class="text-xl font-bold mb-5">Tambah Layanan</h2>
+
+            <div class="mb-4">
+              <label for="service-name" class="block mb-2 font-medium">Nama Layanan</label>
+              <input
+                id="service-name"
+                type="text"
+                required
+                maxlength="150"
+                placeholder="Contoh: Web Development"
+                class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+
+            <div class="mb-6">
+              <label for="service-description" class="block mb-2 font-medium">Deskripsi</label>
+              <textarea
+                id="service-description"
+                required
+                rows="5"
+                placeholder="Tuliskan deskripsi layanan"
+                class="w-full border rounded-lg px-4 py-3 resize-y focus:outline-none focus:ring-2 focus:ring-blue-500"
+              ></textarea>
+            </div>
+
+            <div class="flex gap-3">
+              <button type="submit" class="flex-1 bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700">
+                Simpan
+              </button>
+              <button type="button" id="service-cancel" onclick="resetServiceForm()" class="hidden px-4 py-3 border rounded-lg hover:bg-slate-50">
+                Batal
+              </button>
+            </div>
+          </form>
+
+          <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+            <div class="px-6 py-4 border-b flex justify-between items-center">
+              <h2 class="text-xl font-bold">Daftar Layanan</h2>
+              <button onclick="loadServices()" class="text-sm text-blue-600 hover:underline">Muat Ulang</button>
+            </div>
+            <div id="service-list" class="divide-y">
+              <p class="p-6 text-slate-500">Memuat data...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HALAMAN MENU UTAMA / DASHBOARD -->
+
+    <section id="dashboard" class="page hidden">
+      <div class="max-w-6xl mx-auto px-6 py-12">
+        <div class="flex justify-between items-center mb-8">
+          <div>
+            <h1 class="text-3xl font-bold">Menu Utama</h1>
+
+            <p class="text-slate-500 mt-2">Dashboard NexaTech</p>
+          </div>
+
+          <button
+            onclick="logoutUser()"
+            class="bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600"
+          >
+            Logout
+          </button>
+        </div>
+
+        <!-- WELCOME -->
+        <div class="bg-blue-600 text-white p-8 rounded-2xl mb-8">
+          <h2 class="text-2xl font-bold mb-2">Selamat Datang!</h2>
+
+          <p>Anda berhasil masuk ke halaman utama pengguna.</p>
+        </div>
+
+        <!-- DASHBOARD MENU -->
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+            <h3 class="text-lg font-semibold mb-2">Profil Perusahaan</h3>
+
+            <p class="text-slate-500 mb-4">Lihat informasi perusahaan.</p>
+
+            <button onclick="showPage('detail-company')" class="text-blue-600 hover:underline">
+              Lihat Detail &rarr;
+            </button>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+            <h3 class="text-lg font-semibold mb-2">Layanan</h3>
+
+            <p class="text-slate-500 mb-4">Informasi layanan NexaTech.</p>
+
+            <button onclick="showPage('home')" class="text-blue-600 hover:underline">
+              Lihat Layanan &rarr;
+            </button>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+            <h3 class="text-lg font-semibold mb-2">Kelola Layanan</h3>
+
+            <p class="text-slate-500 mb-4">Tambah dan ubah data layanan.</p>
+
+            <button onclick="openServicesPage()" class="text-blue-600 hover:underline">
+              Kelola &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
