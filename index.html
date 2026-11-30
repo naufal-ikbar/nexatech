@@ -135,11 +135,6 @@
             </div>
           </div>
         </div>
-
-        <!-- FOOTER -->
-        <footer class="mt-16 border-t pt-6 text-center text-slate-500">
-          &copy; 2026 NexaTech. All rights reserved.
-        </footer>
       </div>
     </section>
 
@@ -362,10 +357,18 @@
             </div>
 
             <div class="flex gap-3">
-              <button type="submit" class="flex-1 bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700">
+              <button
+                type="submit"
+                class="flex-1 bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700"
+              >
                 Simpan
               </button>
-              <button type="button" id="service-cancel" onclick="resetServiceForm()" class="hidden px-4 py-3 border rounded-lg hover:bg-slate-50">
+              <button
+                type="button"
+                id="service-cancel"
+                onclick="resetServiceForm()"
+                class="hidden px-4 py-3 border rounded-lg hover:bg-slate-50"
+              >
                 Batal
               </button>
             </div>
@@ -374,7 +377,9 @@
           <div class="bg-white rounded-xl shadow-sm overflow-hidden">
             <div class="px-6 py-4 border-b flex justify-between items-center">
               <h2 class="text-xl font-bold">Daftar Layanan</h2>
-              <button onclick="loadServices()" class="text-sm text-blue-600 hover:underline">Muat Ulang</button>
+              <button onclick="loadServices()" class="text-sm text-blue-600 hover:underline">
+                Muat Ulang
+              </button>
             </div>
             <div id="service-list" class="divide-y">
               <p class="p-6 text-slate-500">Memuat data...</p>
@@ -444,6 +449,11 @@
         </div>
       </div>
     </section>
+
+    <!-- FOOTER -->
+    <footer class=" border-t py-6 text-center text-slate-500">
+      &copy; 2026 by 25552011195_Naufal-Ikbar-Baihaqi_TIF-RP-25D
+    </footer>
     <script src="./js/script.js"></script>
   </body>
 </html>
